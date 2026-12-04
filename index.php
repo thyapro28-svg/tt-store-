@@ -32,7 +32,7 @@ footer{border-top:1px solid #ffffff18;padding:28px 20px;text-align:center;color:
 <body>
 <header>
   <div class="logo">✨ T.T <span>STORE</span></div>
-  <nav><a href="#games">Games</a><a href="#packages">Packages</a><a href="#how">How to order</a></nav>
+  <nav><a href="#games">Games</a><a href="#packages">Packages</a><a href="#how">How to order</a><a href="auth/login.php">Log in</a><a href="auth/register.php">Sign up</a></nav>
   <select id="currency" aria-label="Currency">
     <option value="USD">USD ($)</option><option value="KHR">KHR (៛)</option>
   </select>
