@@ -35,9 +35,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 ?>
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Create account | T.T STORE</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Create account | T.T STORE TOPUP</title><style>
 *{box-sizing:border-box}body{margin:0;background:#0b1020;color:#f7f8ff;font-family:Arial,sans-serif;min-height:100vh;display:grid;place-items:center;padding:20px}.panel{width:min(100%,430px);background:#141d35;border:1px solid #ffffff20;border-radius:18px;padding:28px}h1{color:#c4b5fd;margin-top:0}p{color:#aab5ce}label{display:block;margin:16px 0 7px}input{width:100%;padding:13px;border-radius:9px;border:1px solid #465276;background:#0b1020;color:white}button{margin-top:20px;width:100%;padding:14px;border:0;border-radius:9px;background:#8b5cf6;color:white;font-weight:bold;cursor:pointer}.error{background:#51252f;padding:12px;border-radius:8px;color:#ffd5dc}.link{color:#c4b5fd}
-</style></head><body><main class="panel"><h1>✨ Join T.T STORE</h1><p>Create an account to view your orders.</p>
+</style></head><body><main class="panel"><h1>✨ Join T.T STORE TOPUP</h1><p>Create an account to view your orders.</p>
 <?php if ($error): ?><div class="error"><?= h($error) ?></div><?php endif; ?>
 <form method="post" autocomplete="on">
 <label>Username</label><input name="username" required minlength="3" maxlength="40" autocomplete="username">
