@@ -12,6 +12,7 @@ if (empty($_SESSION['order_csrf'])) $_SESSION['order_csrf'] = bin2hex(random_byt
 $error = '';
 $success = false;
 $orderId = null;
+$selectedPackage = $_POST['package'] ?? ($_GET['package'] ?? '');
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $token = $_POST['csrf'] ?? '';
@@ -45,7 +46,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <?php else: ?>
 <form method="post">
 <input type="hidden" name="csrf" value="<?= h($_SESSION['order_csrf']) ?>">
-<label for="package">Choose package</label><select id="package" name="package" required><option value="">Select a Roblox package</option><?php foreach ($packages as $key => $item): ?><option value="<?= h($key) ?>" <?= (($_POST['package'] ?? '') === $key) ? 'selected' : '' ?>><?= h($item['name']) ?> — $<?= number_format($item['price'], 2) ?></option><?php endforeach; ?></select>
+<label for="package">Choose package</label><select id="package" name="package" required><option value="">Select a Roblox package</option><?php foreach ($packages as $key => $item): ?><option value="<?= h($key) ?>" <?= ($selectedPackage === $key) ? 'selected' : '' ?>><?= h($item['name']) ?> — $<?= number_format($item['price'], 2) ?></option><?php endforeach; ?></select>
 <label for="player_id">Roblox username / Player ID</label><input id="player_id" name="player_id" maxlength="100" required value="<?= h($_POST['player_id'] ?? '') ?>" placeholder="Enter your in-game username or ID"><div class="hint">Never enter or share your Roblox password.</div>
 <button class="btn" type="submit">Submit order</button>
 </form><?php endif; ?>
