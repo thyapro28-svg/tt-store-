@@ -1,5 +1,4 @@
-CREATE DATABASE IF NOT EXISTS tt_store CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE tt_store;
+-- First select the database you created in your hosting control panel.
 
 CREATE TABLE IF NOT EXISTS customers (
   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
