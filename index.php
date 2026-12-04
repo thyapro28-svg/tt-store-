@@ -1,4 +1,6 @@
 <?php
+if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+$isLoggedIn = !empty($_SESSION["customer_id"]);
 $storeName = "T.T STORE TOPUP";
 $telegram = "https://t.me/TethyaXD";
 ?>
@@ -31,7 +33,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <header><div class="wrap nav">
 <a class="brand" href="#">✨ T.T <b>STORE</b></a>
 <nav class="links"><a href="#games">Games</a><a href="#topups">Top-ups</a><a href="#how">How it works</a></nav>
-<div class="actions"><select class="currency" id="currency" aria-label="Currency"><option value="USD">USD $</option><option value="KHR">KHR ៛</option></select><a class="btn ghost" href="auth/login.php">Log in</a></div>
+<div class="actions"><select class="currency" id="currency" aria-label="Currency"><option value="USD">USD $</option><option value="KHR">KHR ៛</option></select><?php if ($isLoggedIn): ?><a class="btn ghost" href="customer/dashboard.php">My orders</a><?php else: ?><a class="btn ghost" href="auth/login.php">Log in</a><?php endif; ?></div>
 </div></header>
 <main class="wrap">
 <div class="hero"><div><span class="eyebrow">🎮 YOUR GAMING TOP-UP STORE</span><h1>Power up your<br><span>next level.</span></h1><p class="lead">Welcome to T.T STORE TOPUP — your place to explore gaming top-ups and find the package you need. Simple ordering, friendly support.</p><div class="hero-buttons"><a class="btn" href="#games">Explore games&nbsp; →</a><a class="btn ghost" href="<?= htmlspecialchars($telegram) ?>" target="_blank" rel="noopener">Contact us</a></div></div>
@@ -44,7 +46,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <article class="package"><h3>190 Robux</h3><div class="price" data-usd="2.40">$2.40</div><div class="sub">Roblox package</div><a class="btn" href="order.php?package=roblox_190">Order now</a></article>
 <article class="package"><h3>400 Robux</h3><div class="price" data-usd="5.00">$5.00</div><div class="sub">Roblox package</div><a class="btn" href="order.php?package=roblox_400">Order now</a></article>
 </div></section>
-<section id="how"><div class="section-top"><div><h2>How it works</h2><p>Easy steps to get started.</p></div></div><div class="how"><article class="step"><div class="num">STEP 01</div><h3>Choose a package</h3><p>Browse the available game and package options.</p></article><article class="step"><div class="num">STEP 02</div><h3>Contact the store</h3><p>Send your selected package to T.T STORE TOPUP on Telegram.</p></article><article class="step"><div class="num">STEP 03</div><h3>Confirm your order</h3><p>We'll confirm availability and explain the payment process before you pay.</p></article></div></section>
+<section id="how"><div class="section-top"><div><h2>How it works</h2><p>Easy steps to get started.</p></div></div><div class="how"><article class="step"><div class="num">STEP 01</div><h3>Choose a package</h3><p>Browse the available game and package options.</p></article><article class="step"><div class="num">STEP 02</div><h3>Submit your order</h3><p>Enter your Roblox username or Player ID and send your order request.</p></article><article class="step"><div class="num">STEP 03</div><h3>Wait for confirmation</h3><p>We'll confirm availability and share payment instructions before you pay.</p></article></div></section>
 <div class="banner"><div><h2>Need help with an order?</h2><p>Message T.T STORE TOPUP and we'll help you.</p></div><a class="btn" href="<?= htmlspecialchars($telegram) ?>" target="_blank" rel="noopener">Chat on Telegram →</a></div>
 </main>
 <footer><div class="wrap foot"><span>© 2026 T.T STORE TOPUP. All rights reserved.</span><span>Gaming top-ups · Customer support: <a href="<?= htmlspecialchars($telegram) ?>">@TethyaXD</a></span></div></footer>
