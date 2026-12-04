@@ -38,11 +38,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 ?>
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Place an order | T.T STORE</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Place an order | T.T STORE TOPUP</title><style>
 *{box-sizing:border-box}body{margin:0;background:#090b18;color:#f8f8ff;font:15px/1.5 Arial,sans-serif;min-height:100vh;padding:24px}.wrap{max-width:650px;margin:35px auto}.panel{background:#14182b;border:1px solid #ffffff20;border-radius:20px;padding:26px}h1{margin-top:0;color:#c4b5fd}p,.muted{color:#a5abc2}label{display:block;margin:17px 0 7px;font-weight:bold}input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #465276;background:#090b18;color:white;font-size:15px}.btn{width:100%;margin-top:22px;padding:14px;border:0;border-radius:10px;background:linear-gradient(110deg,#8b5cf6,#6366f1);color:white;font-weight:bold;font-size:15px;cursor:pointer}.msg{padding:13px;border-radius:10px;margin:15px 0}.error{background:#51252f;color:#ffd5dc}.success{background:#123c30;color:#bbf7d0}.hint{font-size:13px;color:#a5abc2;margin-top:7px}.links{display:flex;justify-content:space-between;gap:15px;margin-top:20px;flex-wrap:wrap}a{color:#c4b5fd}
 </style></head><body><main class="wrap"><section class="panel"><h1>🛒 Place your order</h1><p>Choose a package and enter your Roblox username or Player ID.</p>
 <?php if ($error): ?><div class="msg error"><?= h($error) ?></div><?php endif; ?>
-<?php if ($success): ?><div class="msg success"><strong>Order #<?= (int)$orderId ?> saved!</strong><br>Your order is pending. T.T STORE will confirm availability and send payment instructions. Do not pay until the order is confirmed.</div><p><a href="customer/dashboard.php">View your order history →</a></p>
+<?php if ($success): ?><div class="msg success"><strong>Order #<?= (int)$orderId ?> saved!</strong><br>Your order is pending. T.T STORE TOPUP will confirm availability and send payment instructions. Do not pay until the order is confirmed.</div><p><a href="customer/dashboard.php">View your order history →</a></p>
 <?php else: ?>
 <form method="post">
 <input type="hidden" name="csrf" value="<?= h($_SESSION['order_csrf']) ?>">
