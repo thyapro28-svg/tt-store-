@@ -1,5 +1,5 @@
 <?php
-$storeName = "T.T STORE";
+$storeName = "T.T STORE TOPUP";
 $telegram = "https://t.me/TethyaXD";
 ?>
 <!doctype html>
@@ -34,7 +34,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <div class="actions"><select class="currency" id="currency" aria-label="Currency"><option value="USD">USD $</option><option value="KHR">KHR ៛</option></select><a class="btn ghost" href="auth/login.php">Log in</a></div>
 </div></header>
 <main class="wrap">
-<div class="hero"><div><span class="eyebrow">🎮 YOUR GAMING TOP-UP STORE</span><h1>Power up your<br><span>next level.</span></h1><p class="lead">Welcome to T.T STORE — your place to explore gaming top-ups and find the package you need. Simple ordering, friendly support.</p><div class="hero-buttons"><a class="btn" href="#games">Explore games&nbsp; →</a><a class="btn ghost" href="<?= htmlspecialchars($telegram) ?>" target="_blank" rel="noopener">Contact us</a></div></div>
+<div class="hero"><div><span class="eyebrow">🎮 YOUR GAMING TOP-UP STORE</span><h1>Power up your<br><span>next level.</span></h1><p class="lead">Welcome to T.T STORE TOPUP — your place to explore gaming top-ups and find the package you need. Simple ordering, friendly support.</p><div class="hero-buttons"><a class="btn" href="#games">Explore games&nbsp; →</a><a class="btn ghost" href="<?= htmlspecialchars($telegram) ?>" target="_blank" rel="noopener">Contact us</a></div></div>
 <div class="hero-art"><div class="orb"></div><div class="controller">🎮</div><div class="float f1">✨ Fast support</div><div class="float f2">💎 Game top-ups</div></div></div>
 <section id="games"><div class="section-top"><div><h2>Choose your game</h2><p>Pick a game to see available top-up options.</p></div></div>
 <div class="games"><article class="game"><div class="game-icon">🟩</div><h3>Roblox</h3><p>Robux packages</p><span class="status">Packages listed below</span></article><article class="game"><div class="game-icon">⚔️</div><h3>Mobile Legends</h3><p>Diamonds top-up</p><span class="status">Coming soon</span></article><article class="game"><div class="game-icon">🔥</div><h3>Free Fire</h3><p>Diamonds top-up</p><span class="status">Coming soon</span></article></div>
@@ -44,10 +44,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <article class="package"><h3>190 Robux</h3><div class="price" data-usd="2.40">$2.40</div><div class="sub">Roblox package</div><a class="btn" href="order.php">Order now</a></article>
 <article class="package"><h3>400 Robux</h3><div class="price" data-usd="5.00">$5.00</div><div class="sub">Roblox package</div><a class="btn" href="order.php">Order now</a></article>
 </div></section>
-<section id="how"><div class="section-top"><div><h2>How it works</h2><p>Easy steps to get started.</p></div></div><div class="how"><article class="step"><div class="num">STEP 01</div><h3>Choose a package</h3><p>Browse the available game and package options.</p></article><article class="step"><div class="num">STEP 02</div><h3>Contact the store</h3><p>Send your selected package to T.T STORE on Telegram.</p></article><article class="step"><div class="num">STEP 03</div><h3>Confirm your order</h3><p>We'll confirm availability and explain the payment process before you pay.</p></article></div></section>
-<div class="banner"><div><h2>Need help with an order?</h2><p>Message T.T STORE and we'll help you.</p></div><a class="btn" href="<?= htmlspecialchars($telegram) ?>" target="_blank" rel="noopener">Chat on Telegram →</a></div>
+<section id="how"><div class="section-top"><div><h2>How it works</h2><p>Easy steps to get started.</p></div></div><div class="how"><article class="step"><div class="num">STEP 01</div><h3>Choose a package</h3><p>Browse the available game and package options.</p></article><article class="step"><div class="num">STEP 02</div><h3>Contact the store</h3><p>Send your selected package to T.T STORE TOPUP on Telegram.</p></article><article class="step"><div class="num">STEP 03</div><h3>Confirm your order</h3><p>We'll confirm availability and explain the payment process before you pay.</p></article></div></section>
+<div class="banner"><div><h2>Need help with an order?</h2><p>Message T.T STORE TOPUP and we'll help you.</p></div><a class="btn" href="<?= htmlspecialchars($telegram) ?>" target="_blank" rel="noopener">Chat on Telegram →</a></div>
 </main>
-<footer><div class="wrap foot"><span>© 2026 T.T STORE. All rights reserved.</span><span>Gaming top-ups · Customer support: <a href="<?= htmlspecialchars($telegram) ?>">@TethyaXD</a></span></div></footer>
+<footer><div class="wrap foot"><span>© 2026 T.T STORE TOPUP. All rights reserved.</span><span>Gaming top-ups · Customer support: <a href="<?= htmlspecialchars($telegram) ?>">@TethyaXD</a></span></div></footer>
 <script>
 const currency=document.getElementById('currency');
 currency.addEventListener('change',()=>{const khr=currency.value==='KHR';document.querySelectorAll('[data-usd]').forEach(el=>{const usd=Number(el.dataset.usd);el.textContent=khr?'៛'+Math.round(usd*4100).toLocaleString('en-US'):'$'+usd.toFixed(2)})});
